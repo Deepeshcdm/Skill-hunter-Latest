@@ -1,4 +1,21 @@
+import type { Metadata } from "next";
 import Link from "next/link";
+import { SiteNavbar } from "@/components/site-navbar";
+import { SiteFooter } from "@/components/site-footer";
+import { buildPageMetadata } from "@/lib/seo";
+
+export const metadata: Metadata = buildPageMetadata({
+  title: "Platform Architecture – Resume Parser & ATS Scoring Blueprint",
+  description:
+    "Explore Skill Hunter's Next.js architecture, API endpoints, Firebase-ready data layer, and end-to-end resume analysis pipeline.",
+  path: "/platform",
+  keywords: [
+    "Skill Hunter architecture",
+    "AI resume analyzer API",
+    "ATS scoring engine",
+    "resume parser platform"
+  ]
+});
 
 const collections = [
   {
@@ -44,7 +61,9 @@ const flow = [
 
 export default function PlatformPage() {
   return (
-    <main className="section-pad">
+    <>
+      <SiteNavbar />
+      <main className="section-pad">
       <div className="container-shell">
         <div className="flex flex-wrap items-center justify-between gap-4">
           <div>
@@ -124,5 +143,7 @@ export default function PlatformPage() {
         </section>
       </div>
     </main>
+    <SiteFooter />
+    </>
   );
 }

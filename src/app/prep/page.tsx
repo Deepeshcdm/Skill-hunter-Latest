@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { SiteNavbar } from "@/components/site-navbar";
+import { SiteFooter } from "@/components/site-footer";
 import { PrepInterface } from "@/prep";
 import { useAuth } from "@/context/auth-context";
 
@@ -55,6 +56,7 @@ export default function PrepPage() {
     <div className="min-h-screen bg-slate-50">
       <SiteNavbar />
       <PrepInterface />
+      <SiteFooter />
     </div>
   );
 }
