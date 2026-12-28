@@ -59,10 +59,10 @@ export function SiteFooter() {
             <p className="text-sm text-slate-600">
               Contact:{" "}
               <a
-                href="mailto:hello@skillhunter.app"
+                href="mailto:deepesh@deepeshinnovations.me"
                 className="font-medium text-[var(--primary)] hover:underline"
               >
-                hello@skillhunter.app
+                deepesh@deepeshinnovations.me
               </a>
             </p>
           </div>

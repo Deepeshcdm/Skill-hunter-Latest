@@ -436,7 +436,7 @@ export function LandingPage() {
                 <li>Team audit controls</li>
               </ul>
               <Link
-                href="mailto:hello@skillhunter.app"
+                href="mailto:deepesh@deepeshinnovations.me"
                 className="pill mt-6 inline-flex border border-slate-300 px-5 py-2.5 text-sm font-semibold hover:border-slate-900"
               >
                 Contact Sales

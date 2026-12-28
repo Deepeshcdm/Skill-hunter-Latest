@@ -60,7 +60,7 @@ export function buildOrganizationSchema() {
     name: SITE_NAME,
     url: `${SITE_URL}/`,
     logo: `${SITE_URL}/web-app-manifest-512x512.png`,
-    email: "hello@skillhunter.app"
+    email: "deepesh@deepeshinnovations.me"
   };
 }
 

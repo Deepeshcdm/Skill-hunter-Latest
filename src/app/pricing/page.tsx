@@ -57,7 +57,7 @@ const plans = [
     subtitle: "For HR teams, colleges & placement cells",
     highlighted: false,
     ctaLabel: "Contact Sales",
-    ctaHref: "mailto:hello@skillhunter.app",
+    ctaHref: "mailto:deepesh@deepeshinnovations.me",
     features: [
       "Custom role matching rules",
       "HR & recruiter candidate pipeline dashboard",
@@ -79,7 +79,7 @@ const faqs = [
   },
   {
     q: "Do you offer custom setups for hiring teams or campuses?",
-    a: "Yes. Reach out to hello@skillhunter.app to discuss Enterprise configurations tailored to placement teams, bootcamps, or internal recruiting workflows."
+    a: "Yes. Reach out to deepesh@deepeshinnovations.me to discuss Enterprise configurations tailored to placement teams, bootcamps, or internal recruiting workflows."
   },
   {
     q: "Can I read ATS guides and use the Prep Hub without upgrading?",
